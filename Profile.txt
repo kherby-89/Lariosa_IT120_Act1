@@ -1,0 +1,14 @@
+First Name: Kherby
+MiddleName: Cuadra
+LastName: Lariosa
+Age: 25
+Birthdate: 2004-05-11
+First: Kherby
+MiddleName: Cuadra
+LastName: Lariosa
+Age: 21
+Birthdate: 2004-05-11
+Birth Place: Kibawe, Bukidnon
+Religion: Roman Catholic
+Father's Name: Stephen Quilang Lariosa
+Mother's Name: Nedye Dagangon Cuadra
